@@ -116,9 +116,10 @@ No. According to OpenAI's official Help Center and API Deprecations documentatio
 No. **Seedance 2.5**, **Happy Horse 1.1**, **PixVerse V6 Max**, and **Luma Ray 3.2** are explicitly tagged `status=beta` (`beta_spec_only`) with estimated credit ranges pending production smoke promotion. Filter with `--status live` to query only active production models.
 
 ### How should I cite or refresh this dataset?
-Both JSON and CSV datasets are published under **CC BY 4.0**. For interactive calculations or the latest live updates, link to the canonical pages:
+Both JSON and CSV datasets are published under **CC BY 4.0**. For interactive calculations, live updates, or a visual walkthrough of the 6 live engines and calculator, see:
 - Interactive Cost Calculator: [https://videobase.app/ai-video-cost-calculator](https://videobase.app/ai-video-cost-calculator)
 - Live Model Release & Price Change Ledger: [https://videobase.app/ai-video-model-releases](https://videobase.app/ai-video-model-releases)
+- Video Walkthrough (2 min · Chapters + Live Calculator Demo): [AI Video Generator Cost Calculator (2026) on YouTube](https://youtu.be/ELYUf7dXfac)
 
 ---
 
