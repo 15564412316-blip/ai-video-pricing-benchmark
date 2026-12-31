@@ -1,0 +1,135 @@
+record_type,platform,model_name,status,mode,resolution,duration_sec,audio,credits,usd_starter_or_entry,usd_pro_pack,usd_per_sec_starter,usd_per_sec_pro,billing_model,as_of,source_url
+videobase_tier,VideoBase,HappyWan,live,text-to-video,480p,5,false,115,1.15,0.92,0.23,0.184,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,text-to-video,480p,5,true,115,1.15,0.92,0.23,0.184,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,text-to-video,480p,6,false,135,1.35,1.08,0.225,0.18,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,text-to-video,480p,6,true,135,1.35,1.08,0.225,0.18,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,text-to-video,720p,5,false,225,2.25,1.8,0.45,0.36,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,text-to-video,720p,5,true,225,2.25,1.8,0.45,0.36,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,text-to-video,720p,6,false,270,2.7,2.16,0.45,0.36,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,text-to-video,720p,6,true,270,2.7,2.16,0.45,0.36,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,text-to-video,1080p,5,false,445,4.45,3.56,0.889,0.712,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,text-to-video,1080p,5,true,445,4.45,3.56,0.889,0.712,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,text-to-video,1080p,6,false,535,5.34,4.28,0.891,0.713,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,text-to-video,1080p,6,true,535,5.34,4.28,0.891,0.713,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,image-to-video,480p,5,false,115,1.15,0.92,0.23,0.184,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,image-to-video,480p,5,true,115,1.15,0.92,0.23,0.184,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,image-to-video,480p,6,false,135,1.35,1.08,0.225,0.18,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,image-to-video,480p,6,true,135,1.35,1.08,0.225,0.18,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,image-to-video,720p,5,false,225,2.25,1.8,0.45,0.36,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,image-to-video,720p,5,true,225,2.25,1.8,0.45,0.36,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,image-to-video,720p,6,false,270,2.7,2.16,0.45,0.36,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,image-to-video,720p,6,true,270,2.7,2.16,0.45,0.36,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,image-to-video,1080p,5,false,445,4.45,3.56,0.889,0.712,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,image-to-video,1080p,5,true,445,4.45,3.56,0.889,0.712,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,image-to-video,1080p,6,false,535,5.34,4.28,0.891,0.713,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,HappyWan,live,image-to-video,1080p,6,true,535,5.34,4.28,0.891,0.713,one-time-pack,2026-12-29,https://videobase.app/models/happywan
+videobase_tier,VideoBase,Veo 3.1 Lite,live,text-to-video,720p,4,false,55,0.55,0.44,0.137,0.11,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,text-to-video,720p,4,true,90,0.9,0.72,0.225,0.18,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,text-to-video,720p,6,false,80,0.8,0.64,0.133,0.107,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,text-to-video,720p,6,true,135,1.35,1.08,0.225,0.18,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,text-to-video,720p,8,false,110,1.1,0.88,0.137,0.11,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,text-to-video,720p,8,true,180,1.8,1.44,0.225,0.18,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,text-to-video,1080p,4,false,90,0.9,0.72,0.225,0.18,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,text-to-video,1080p,4,true,145,1.45,1.16,0.362,0.29,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,text-to-video,1080p,6,false,135,1.35,1.08,0.225,0.18,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,text-to-video,1080p,6,true,215,2.15,1.72,0.358,0.287,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,text-to-video,1080p,8,false,180,1.8,1.44,0.225,0.18,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,text-to-video,1080p,8,true,285,2.85,2.28,0.356,0.285,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,image-to-video,720p,4,false,55,0.55,0.44,0.137,0.11,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,image-to-video,720p,4,true,90,0.9,0.72,0.225,0.18,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,image-to-video,720p,6,false,80,0.8,0.64,0.133,0.107,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,image-to-video,720p,6,true,135,1.35,1.08,0.225,0.18,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,image-to-video,720p,8,false,110,1.1,0.88,0.137,0.11,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,image-to-video,720p,8,true,180,1.8,1.44,0.225,0.18,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,image-to-video,1080p,4,false,90,0.9,0.72,0.225,0.18,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,image-to-video,1080p,4,true,145,1.45,1.16,0.362,0.29,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,image-to-video,1080p,6,false,135,1.35,1.08,0.225,0.18,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,image-to-video,1080p,6,true,215,2.15,1.72,0.358,0.287,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,image-to-video,1080p,8,false,180,1.8,1.44,0.225,0.18,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Veo 3.1 Lite,live,image-to-video,1080p,8,true,285,2.85,2.28,0.356,0.285,one-time-pack,2026-12-29,https://videobase.app/models/veo-3-1-lite
+videobase_tier,VideoBase,Kling 4.0,live,text-to-video,720p,5,false,350,3.5,2.8,0.699,0.56,one-time-pack,2026-12-29,https://videobase.app/models/kling-4-0
+videobase_tier,VideoBase,Kling 4.0,live,text-to-video,1080p,5,false,525,5.24,4.2,1.049,0.84,one-time-pack,2026-12-29,https://videobase.app/models/kling-4-0
+videobase_tier,VideoBase,Kling 4.0,live,image-to-video,720p,5,false,350,3.5,2.8,0.699,0.56,one-time-pack,2026-12-29,https://videobase.app/models/kling-4-0
+videobase_tier,VideoBase,Kling 4.0,live,image-to-video,1080p,5,false,525,5.24,4.2,1.049,0.84,one-time-pack,2026-12-29,https://videobase.app/models/kling-4-0
+videobase_tier,VideoBase,Seedance 2.0 Mini,live,text-to-video,480p,5,false,180,1.8,1.44,0.36,0.288,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-0-mini
+videobase_tier,VideoBase,Seedance 2.0 Mini,live,text-to-video,480p,5,true,180,1.8,1.44,0.36,0.288,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-0-mini
+videobase_tier,VideoBase,Seedance 2.0 Mini,live,text-to-video,480p,6,false,215,2.15,1.72,0.358,0.287,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-0-mini
+videobase_tier,VideoBase,Seedance 2.0 Mini,live,text-to-video,480p,6,true,215,2.15,1.72,0.358,0.287,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-0-mini
+videobase_tier,VideoBase,Seedance 2.0 Mini,live,text-to-video,720p,5,false,355,3.55,2.84,0.709,0.568,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-0-mini
+videobase_tier,VideoBase,Seedance 2.0 Mini,live,text-to-video,720p,5,true,355,3.55,2.84,0.709,0.568,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-0-mini
+videobase_tier,VideoBase,Seedance 2.0 Mini,live,text-to-video,720p,6,false,430,4.3,3.44,0.716,0.573,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-0-mini
+videobase_tier,VideoBase,Seedance 2.0 Mini,live,text-to-video,720p,6,true,430,4.3,3.44,0.716,0.573,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-0-mini
+videobase_tier,VideoBase,Seedance 2.0 Mini,live,image-to-video,480p,5,false,180,1.8,1.44,0.36,0.288,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-0-mini
+videobase_tier,VideoBase,Seedance 2.0 Mini,live,image-to-video,480p,5,true,180,1.8,1.44,0.36,0.288,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-0-mini
+videobase_tier,VideoBase,Seedance 2.0 Mini,live,image-to-video,480p,6,false,215,2.15,1.72,0.358,0.287,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-0-mini
+videobase_tier,VideoBase,Seedance 2.0 Mini,live,image-to-video,480p,6,true,215,2.15,1.72,0.358,0.287,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-0-mini
+videobase_tier,VideoBase,Seedance 2.0 Mini,live,image-to-video,720p,5,false,355,3.55,2.84,0.709,0.568,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-0-mini
+videobase_tier,VideoBase,Seedance 2.0 Mini,live,image-to-video,720p,5,true,355,3.55,2.84,0.709,0.568,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-0-mini
+videobase_tier,VideoBase,Seedance 2.0 Mini,live,image-to-video,720p,6,false,430,4.3,3.44,0.716,0.573,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-0-mini
+videobase_tier,VideoBase,Seedance 2.0 Mini,live,image-to-video,720p,6,true,430,4.3,3.44,0.716,0.573,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-0-mini
+videobase_tier,VideoBase,MiniMax H3 Max Turbo,live,text-to-video,480p,5,false,60,0.6,0.48,0.12,0.096,one-time-pack,2026-12-29,https://videobase.app/models/minimax-h3-max-turbo
+videobase_tier,VideoBase,MiniMax H3 Max Turbo,live,text-to-video,480p,6,false,70,0.7,0.56,0.117,0.093,one-time-pack,2026-12-29,https://videobase.app/models/minimax-h3-max-turbo
+videobase_tier,VideoBase,MiniMax H3 Max Turbo,live,text-to-video,768p,5,false,90,0.9,0.72,0.18,0.144,one-time-pack,2026-12-29,https://videobase.app/models/minimax-h3-max-turbo
+videobase_tier,VideoBase,MiniMax H3 Max Turbo,live,text-to-video,768p,6,false,110,1.1,0.88,0.183,0.147,one-time-pack,2026-12-29,https://videobase.app/models/minimax-h3-max-turbo
+videobase_tier,VideoBase,MiniMax H3 Max Turbo,live,image-to-video,480p,5,false,60,0.6,0.48,0.12,0.096,one-time-pack,2026-12-29,https://videobase.app/models/minimax-h3-max-turbo
+videobase_tier,VideoBase,MiniMax H3 Max Turbo,live,image-to-video,480p,6,false,70,0.7,0.56,0.117,0.093,one-time-pack,2026-12-29,https://videobase.app/models/minimax-h3-max-turbo
+videobase_tier,VideoBase,MiniMax H3 Max Turbo,live,image-to-video,768p,5,false,90,0.9,0.72,0.18,0.144,one-time-pack,2026-12-29,https://videobase.app/models/minimax-h3-max-turbo
+videobase_tier,VideoBase,MiniMax H3 Max Turbo,live,image-to-video,768p,6,false,110,1.1,0.88,0.183,0.147,one-time-pack,2026-12-29,https://videobase.app/models/minimax-h3-max-turbo
+videobase_tier,VideoBase,Wan 3.0 Prime,live,text-to-video,480p,3,false,95,0.95,0.76,0.316,0.253,one-time-pack,2026-12-29,https://videobase.app/models/wan-3-0-prime
+videobase_tier,VideoBase,Wan 3.0 Prime,live,text-to-video,480p,3,true,95,0.95,0.76,0.316,0.253,one-time-pack,2026-12-29,https://videobase.app/models/wan-3-0-prime
+videobase_tier,VideoBase,Wan 3.0 Prime,live,text-to-video,480p,4,false,125,1.25,1,0.312,0.25,one-time-pack,2026-12-29,https://videobase.app/models/wan-3-0-prime
+videobase_tier,VideoBase,Wan 3.0 Prime,live,text-to-video,480p,4,true,125,1.25,1,0.312,0.25,one-time-pack,2026-12-29,https://videobase.app/models/wan-3-0-prime
+videobase_tier,VideoBase,Wan 3.0 Prime,live,image-to-video,480p,3,false,95,0.95,0.76,0.316,0.253,one-time-pack,2026-12-29,https://videobase.app/models/wan-3-0-prime
+videobase_tier,VideoBase,Wan 3.0 Prime,live,image-to-video,480p,3,true,95,0.95,0.76,0.316,0.253,one-time-pack,2026-12-29,https://videobase.app/models/wan-3-0-prime
+videobase_tier,VideoBase,Wan 3.0 Prime,live,image-to-video,480p,4,false,125,1.25,1,0.312,0.25,one-time-pack,2026-12-29,https://videobase.app/models/wan-3-0-prime
+videobase_tier,VideoBase,Wan 3.0 Prime,live,image-to-video,480p,4,true,125,1.25,1,0.312,0.25,one-time-pack,2026-12-29,https://videobase.app/models/wan-3-0-prime
+videobase_tier,VideoBase,Seedance 2.5,beta,text-to-video,480p,4,false,410,4.1,3.28,1.024,0.82,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-5
+videobase_tier,VideoBase,Seedance 2.5,beta,text-to-video,480p,4,true,410,4.1,3.28,1.024,0.82,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-5
+videobase_tier,VideoBase,Seedance 2.5,beta,text-to-video,480p,5,false,515,5.14,4.12,1.029,0.824,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-5
+videobase_tier,VideoBase,Seedance 2.5,beta,text-to-video,480p,5,true,515,5.14,4.12,1.029,0.824,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-5
+videobase_tier,VideoBase,Seedance 2.5,beta,image-to-video,480p,4,false,410,4.1,3.28,1.024,0.82,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-5
+videobase_tier,VideoBase,Seedance 2.5,beta,image-to-video,480p,4,true,410,4.1,3.28,1.024,0.82,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-5
+videobase_tier,VideoBase,Seedance 2.5,beta,image-to-video,480p,5,false,515,5.14,4.12,1.029,0.824,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-5
+videobase_tier,VideoBase,Seedance 2.5,beta,image-to-video,480p,5,true,515,5.14,4.12,1.029,0.824,one-time-pack,2026-12-29,https://videobase.app/models/seedance-2-5
+videobase_tier,VideoBase,Happy Horse 1.1,beta,text-to-video,720p,5,false,315,3.15,2.52,0.629,0.504,one-time-pack,2026-12-29,https://videobase.app/models/happy-horse-1-1
+videobase_tier,VideoBase,Happy Horse 1.1,beta,text-to-video,720p,6,false,375,3.75,3,0.624,0.5,one-time-pack,2026-12-29,https://videobase.app/models/happy-horse-1-1
+videobase_tier,VideoBase,Happy Horse 1.1,beta,text-to-video,1080p,5,false,400,4,3.2,0.799,0.64,one-time-pack,2026-12-29,https://videobase.app/models/happy-horse-1-1
+videobase_tier,VideoBase,Happy Horse 1.1,beta,text-to-video,1080p,6,false,480,4.8,3.84,0.799,0.64,one-time-pack,2026-12-29,https://videobase.app/models/happy-horse-1-1
+videobase_tier,VideoBase,Happy Horse 1.1,beta,image-to-video,720p,5,false,315,3.15,2.52,0.629,0.504,one-time-pack,2026-12-29,https://videobase.app/models/happy-horse-1-1
+videobase_tier,VideoBase,Happy Horse 1.1,beta,image-to-video,720p,6,false,375,3.75,3,0.624,0.5,one-time-pack,2026-12-29,https://videobase.app/models/happy-horse-1-1
+videobase_tier,VideoBase,Happy Horse 1.1,beta,image-to-video,1080p,5,false,400,4,3.2,0.799,0.64,one-time-pack,2026-12-29,https://videobase.app/models/happy-horse-1-1
+videobase_tier,VideoBase,Happy Horse 1.1,beta,image-to-video,1080p,6,false,480,4.8,3.84,0.799,0.64,one-time-pack,2026-12-29,https://videobase.app/models/happy-horse-1-1
+videobase_tier,VideoBase,PixVerse V6 Max,beta,text-to-video,360p,5,false,120,1.2,0.96,0.24,0.192,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,text-to-video,360p,5,true,180,1.8,1.44,0.36,0.288,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,text-to-video,360p,8,false,195,1.95,1.56,0.244,0.195,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,text-to-video,360p,8,true,290,2.9,2.32,0.362,0.29,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,text-to-video,540p,5,false,180,1.8,1.44,0.36,0.288,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,text-to-video,540p,5,true,220,2.2,1.76,0.44,0.352,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,text-to-video,540p,8,false,290,2.9,2.32,0.362,0.29,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,text-to-video,540p,8,true,355,3.55,2.84,0.443,0.355,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,text-to-video,720p,5,false,220,2.2,1.76,0.44,0.352,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,text-to-video,720p,5,true,300,3,2.4,0.599,0.48,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,text-to-video,720p,8,false,355,3.55,2.84,0.443,0.355,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,text-to-video,720p,8,true,480,4.8,3.84,0.599,0.48,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,image-to-video,360p,5,false,120,1.2,0.96,0.24,0.192,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,image-to-video,360p,5,true,180,1.8,1.44,0.36,0.288,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,image-to-video,360p,8,false,195,1.95,1.56,0.244,0.195,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,image-to-video,360p,8,true,290,2.9,2.32,0.362,0.29,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,image-to-video,540p,5,false,180,1.8,1.44,0.36,0.288,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,image-to-video,540p,5,true,220,2.2,1.76,0.44,0.352,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,image-to-video,540p,8,false,290,2.9,2.32,0.362,0.29,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,image-to-video,540p,8,true,355,3.55,2.84,0.443,0.355,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,image-to-video,720p,5,false,220,2.2,1.76,0.44,0.352,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,image-to-video,720p,5,true,300,3,2.4,0.599,0.48,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,image-to-video,720p,8,false,355,3.55,2.84,0.443,0.355,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,PixVerse V6 Max,beta,image-to-video,720p,8,true,480,4.8,3.84,0.599,0.48,one-time-pack,2026-12-29,https://videobase.app/models/pixverse-v6-max
+videobase_tier,VideoBase,Luma Ray 3.2,beta,text-to-video,540p,5,false,225,2.25,1.8,0.45,0.36,one-time-pack,2026-12-29,https://videobase.app/models/luma-ray-3-2
+videobase_tier,VideoBase,Luma Ray 3.2,beta,text-to-video,720p,5,false,445,4.45,3.56,0.889,0.712,one-time-pack,2026-12-29,https://videobase.app/models/luma-ray-3-2
+videobase_tier,VideoBase,Luma Ray 3.2,beta,image-to-video,540p,5,false,70,0.7,0.56,0.14,0.112,one-time-pack,2026-12-29,https://videobase.app/models/luma-ray-3-2
+videobase_tier,VideoBase,Luma Ray 3.2,beta,image-to-video,720p,5,false,135,1.35,1.08,0.27,0.216,one-time-pack,2026-12-29,https://videobase.app/models/luma-ray-3-2
+market_benchmark,VideoBase (One-Time Pack),Lowest-cost live 720p: Veo 3.1 Lite 4s silent (55 cr),public_list,reference,varies,varies,varies,,Entry $9.99 once,,$0.110–$0.137/s,0.11,one-time-pack,2026-12-29,https://videobase.app/pricing
+market_benchmark,Runway (Standard → Max Monthly),Gen-4.5 (12 cr/s); Seedance 2.5 720p $0.300/s on Max,public_list,reference,varies,varies,varies,,$15–$95 / mo,,$0.120–$0.288/s,0.12,monthly-subscription,2026-12-29,https://runwayml.com/pricing
+market_benchmark,Higgsfield AI (Starter → Ultra Monthly),Seedance 2.5 720p w/ audio (Ultra $129/mo equivalent),public_list,reference,varies,varies,varies,,$19–$129 / mo,,$0.301/s,0.301,monthly-subscription,2026-12-29,https://higgsfield.ai/pricing
+market_benchmark,Pollo AI (Lite → Ultra Monthly),5s 720p Seedance (~40 cr) across monthly tiers,public_list,reference,varies,varies,varies,,$15–$29+ / mo,,~$0.12–$0.25/s,0.12,monthly-subscription,2026-12-29,https://pollo.ai/pricing
+market_benchmark,Kling AI (Standard → Pro Monthly),Kling native models only (660 cr Standard),public_list,reference,varies,varies,varies,,$8.80–$32.56 / mo,,Varies by tier,,monthly-subscription,2026-12-29,https://klingai.com/
+market_benchmark,fal.ai (Agent Pro / Developer API),Seedance 2.5 720p web token est. (after 5% web discount),public_list,reference,varies,varies,varies,,API / $200/mo,,~$0.439/s,0.439,api-usage,2026-12-29,https://fal.ai/
