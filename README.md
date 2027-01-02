@@ -1,10 +1,10 @@
-# AI Video Pricing Benchmark & Model Release Dataset (2026)
+# AI Video Pricing Benchmark & Model Release Dataset (2026–2027)
 
-*Last verified: 2026-12-30 (model release ledger) · 2026-12-29 (public pricing benchmark; valid 45 days until 2027-02-12) | License: [CC BY 4.0](LICENSE)*
+*Last verified: 2027-01-01 (public pricing benchmark; 270 live tiers across 14 live engines; valid 45 days until 2027-02-15) · 2026-12-30 (model release ledger) | License: [CC BY 4.0](LICENSE)*
 
 ## Quick Answer (TL;DR)
 
-Across publicly listed US AI video rates checked on **2026-12-29**, 720p generation ranges from **$0.110–$0.137/s** on one-time non-expiring credit packs (VideoBase, Veo 3.1 Lite 4s silent, $9.99 entry) to **$0.120–$0.301/s** on monthly subscriptions (Runway $15–$95/mo, Pollo AI $15–$29+/mo, Higgsfield AI $19–$129/mo) and **~$0.439/s** on usage-based developer APIs (fal.ai). OpenAI retired the Sora web/mobile apps on **2026-04-26** and the Sora API on **2026-09-24**.
+Across publicly listed US AI video rates checked on **2027-01-01**, 720p generation ranges from **$0.110–$0.137/s** on one-time non-expiring credit packs (VideoBase, Veo 3.1 Lite 4s silent; 10 free credits after email verification + `$1.99 / 200 cr` Trial Pack + `$9.99` Starter entry; 14 live video engines starting from 40 cr on Gemini Omni Flash 1.1) to **$0.120–$0.301/s** on monthly subscriptions (Runway $15–$95/mo, Pollo AI $15–$29+/mo, Higgsfield AI $19–$129/mo) and **~$0.439/s** on usage-based developer APIs (fal.ai). OpenAI retired the Sora web/mobile apps on **2026-04-26** and the Sora API on **2026-09-24**.
 
 ---
 
@@ -23,7 +23,7 @@ All figures below are copied directly from [`data/ai-video-pricing-benchmark.jso
 
 ### Objective Best-For Split (When to Use Each Billing Model)
 
-- **One-time non-expiring credit packs (e.g., [VideoBase](https://videobase.app/ai-video-cost-calculator))**: Best for creators and small teams producing intermittent batches across multiple video models (Veo 3.1 Lite, MiniMax H3 Max Turbo, HappyWan, Wan 3.0 Prime, Seedance 2.0 Mini, Kling 4.0) who want $9.99 entry, upfront per-clip quotes, automatic credit refunds on confirmed failures, and zero monthly credit reset.
+- **One-time non-expiring credit packs (e.g., [VideoBase](https://videobase.app/ai-video-cost-calculator))**: Best for creators and small teams producing intermittent batches across 14 live video engines (Gemini Omni Flash 1.1 from 40 cr, Veo 3.1 Lite from 55 cr, Luma Ray 3.2 from 70 cr, Kling 4.5, Seedance 2.6 + Flash, PixVerse V6 Max, Wan 3.0 Prime, MiniMax H3 Max Turbo, etc.) who want 10 free email-verified credits, a `$1.99 / 200 cr` one-time Trial Pack, upfront per-clip quotes, automatic credit refunds on confirmed failures, and zero monthly credit reset.
 - **Monthly subscriptions (Runway, Higgsfield AI, Pollo AI, Kling AI)**: Best for high-volume teams generating 300+ hero 1080p clips every month where a $95–$129/mo pool lowers marginal unit cost, or creators locked into a single native studio ecosystem (such as Runway Gen-4.5 or Kling native tiers).
 - **Usage-based developer APIs (fal.ai or direct vendor APIs)**: Best for engineering teams embedding programmatic REST video pipelines into automated backends where a browser creator studio is unnecessary.
 
@@ -55,7 +55,7 @@ Derived strictly from [`data/ai-video-model-releases.json`](data/ai-video-model-
 | **Popular** | $24.99 | 2,800 | $0.00892 *(exact: $0.008925)* | Never expires | No |
 | **Pro** | $59.99 | 7,500 | $0.00800 | Never expires | No |
 
-Policy summary from `policies` in [`data/ai-video-pricing-benchmark.json`](data/ai-video-pricing-benchmark.json): `0` signup bonus credits (pure pay-per-clip packs; FLUX images start at 5 credits, live AI video renders start at 55 credits), `100%` automatic credit refund on confirmed upstream failure or timeout, `7` days output retention in cloud storage, and `7`-day refund policy for unused packs.
+Policy summary (updated `2027-01-01` production): **10 free credits after email verification** (2 FLUX keyframes), optional one-time **`$1.99 / 200 cr` Trial Pack** plus non-expiring packs (`$9.99 / 1,000`, `$24.99 / 2,800`, `$59.99 / 7,500`) via Card/Wallet (Waffo) & PayPal; zero monthly subscription; **14 live AI video engines** starting at 40 credits (`Gemini Omni Flash 1.1`), 55 credits (`Veo 3.1 Lite`), and 70 credits (`Luma Ray 3.2`), plus 5 live image/control engines, Kling Motion Control (`/ai-dance-generator`), and free browser-local tools (`/tools/ai-storyboard-generator`, `/tools/extract-video-frames`); `100%` automatic credit refund on confirmed failures.
 
 ---
 
@@ -112,8 +112,8 @@ One-time packs (such as VideoBase Starter $9.99 / Popular $24.99 / Pro $59.99) n
 ### Is OpenAI Sora still available via web app or API?
 No. According to OpenAI's official Help Center and API Deprecations documentation (recorded in [`data/ai-video-model-releases.csv`](data/ai-video-model-releases.csv)), OpenAI discontinued the consumer Sora web and mobile apps on **2026-04-26** and retired the Sora developer API on **2026-09-24**.
 
-### Are the 4 Beta models in the dataset runnable in production?
-No. **Seedance 2.5**, **Happy Horse 1.1**, **PixVerse V6 Max**, and **Luma Ray 3.2** are explicitly tagged `status=beta` (`beta_spec_only`) with estimated credit ranges pending production smoke promotion. Filter with `--status live` to query only active production models.
+### Are all 14 models in the 2027-01-01 dataset runnable in production?
+Yes. As of `2027-01-01`, all **14 video engines** across **270 configurations** in [`data/ai-video-pricing-benchmark.json`](data/ai-video-pricing-benchmark.json) (including `Gemini Omni Flash 1.1`, `Veo 3.1 Lite`, `Luma Ray 3.2`, `Kling 4.5`, `Seedance 2.6` + Flash, `PixVerse V6 Max`, `Wan 3.0 Prime`, and `MiniMax H3 Max Turbo`) are `status=live` (`betaPreviewModelCount=0`). OpenAI Sora remains marked `retired`.
 
 ### How should I cite or refresh this dataset?
 Both JSON and CSV datasets are published under **CC BY 4.0**. For interactive calculations, live updates, or a visual walkthrough of the 6 live engines and calculator, see:
