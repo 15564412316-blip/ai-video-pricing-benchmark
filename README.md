@@ -101,7 +101,7 @@ python3 scripts/query_benchmark.py --status live --audio true --max-usd-per-sec 
 - **Pricing projection**: VideoBase per-clip and per-second figures are calculated directly from the live production catalog (`1 credit = $0.00999` Starter / `$0.008925` Popular / `$0.00800` Pro; one-time non-expiring packs).
 - **Third-party market snapshots**: Competitor figures reflect publicly listed US pricing checked on `2027-01-01` without promotional first-month discounts. Different models and resolutions are explicitly labeled in `benchmarkModel`; no unverified or promotional claims are substituted.
 - **Release ledger verification**: Cross-platform snapshots and vendor retirements (including OpenAI's Sora web/app shutdown on `2026-04-26` and Sora API retirement on `2026-09-24`) cite official public source URLs checked on `verifiedOn`. `previousPriceOrSpec` remains `null` unless dual-date official URLs verify a change.
-- **Disclosure & trademarks**: Maintained by the independent team behind [VideoBase](https://videobase.app/). OpenAI, Google, Hailuo AI, Alibaba, ByteDance, Kuaishou, Black Forest Labs, Runway, Higgsfield, Pollo AI, Kling AI, Luma, and fal.ai are trademarks of their respective owners. VideoBase is independent and not affiliated with them.
+- **Disclosure & trademarks**: Maintained by the independent team behind [VideoBase](https://videobase.app). OpenAI, Google, Hailuo AI, Alibaba, ByteDance, Kuaishou, Black Forest Labs, Runway, Higgsfield, Pollo AI, Kling AI, Luma, and fal.ai are trademarks of their respective owners. VideoBase is independent and not affiliated with them.
 
 ---
 
