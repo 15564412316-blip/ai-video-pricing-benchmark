@@ -8,9 +8,9 @@ Across publicly listed US AI video rates checked on **2027-01-01**, 720p generat
 
 ---
 
-## Public Platform Pricing Comparison (Verified 2026-12-29)
+## Public Platform Pricing Comparison (Verified 2027-01-01)
 
-All figures below are copied directly from [`data/ai-video-pricing-benchmark.json`](data/ai-video-pricing-benchmark.json) and reflect publicly listed US pricing checked on `2026-12-29` without promotional first-month discounts.
+All figures below are copied directly from [`data/ai-video-pricing-benchmark.json`](data/ai-video-pricing-benchmark.json) and reflect publicly listed US pricing checked on `2027-01-01` without promotional first-month discounts.
 
 | Platform | Billing Model | Entry / Plan Range | Benchmark $/sec | Benchmark Scope & Model | Credit Expiry & Policy | Official Source |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -29,22 +29,26 @@ All figures below are copied directly from [`data/ai-video-pricing-benchmark.jso
 
 ---
 
-## AI Video Model Catalog & Status Matrix (Verified 2026-12-30)
+## AI Video Model Catalog & Status Matrix (Verified 2027-01-01)
 
-Derived strictly from [`data/ai-video-model-releases.json`](data/ai-video-model-releases.json) (`modelMatrix`, 11 entries). **Beta models are specification previews only and are NOT runnable in production today.**
+Derived strictly from [`data/ai-video-model-releases.json`](data/ai-video-model-releases.json) (`modelMatrix`, 15 entries: **14 live video engines** + 1 retired).
 
 | Model | Vendor | Status | Verified Date | Key Specs | Credit Floor | Clip Cost (Pro → Starter) | USD/sec (Pro → Starter) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **MiniMax H3 Max Turbo** | Hailuo AI | `live` | 2026-12-11 | 480p/768p · 5–6s · 16:9 I2V / Multi T2V · Silent · Start+End | 60 cr | $0.48–$0.60 | **$0.096–$0.120/s** |
-| **Veo 3.1 Lite** | Google | `live` | 2026-12-11 | 720p/1080p · 4–8s · 16:9/9:16 · Opt. audio · Start frame | 55 cr | $0.44–$0.55 | **$0.110–$0.137/s** |
-| **HappyWan** | Alibaba | `live` | 2026-12-12 | 480p/720p/1080p · 5–6s · 16:9/9:16/1:1 · Opt. audio · Start+End | 115 cr | $0.92–$1.15 | **$0.184–$0.230/s** |
-| **Wan 3.0 Prime** | Alibaba Wan | `live` | 2026-12-11 | 480p · 3–4s · 16:9/9:16/1:1 · Opt. audio · Start+End | 95 cr | $0.76–$0.95 | **$0.253–$0.316/s** |
-| **Seedance 2.0 Mini** | ByteDance | `live` | 2026-12-11 | 480p/720p · 5–6s · 16:9 · Opt. audio · Start+End | 180 cr | $1.44–$1.80 | **$0.288–$0.360/s** |
-| **Kling 4.0** | Kuaishou | `live` | 2026-12-11 | 720p/1080p · 5s · Matches Frame A (I2V) · Silent · Start+End | 350 cr | $2.80–$3.50 | **$0.560–$0.699/s** |
-| **Luma Ray 3.2** | Luma AI | `beta` *(preview only)* | 2026-12-12 | 540p/720p · 5s · 16:9/9:16/1:1 · Silent · Start+End | Est. 70 cr | ~$0.56–$0.70 | $0.112–$0.140/s |
-| **PixVerse V6 Max** | PixVerse | `beta` *(preview only)* | 2026-12-12 | 360p/540p/720p · 5–8s · 16:9/9:16/1:1 · Opt. audio · Start frame | Est. 120 cr | ~$0.96–$1.20 | $0.192–$0.240/s |
-| **Happy Horse 1.1** | Alibaba | `beta` *(preview only)* | 2026-12-12 | 720p/1080p · 5–6s · 16:9/9:16/1:1 · Built-in audio · Start frame | Est. 315 cr | ~$2.52–$3.15 | $0.504–$0.629/s |
-| **Seedance 2.5** | ByteDance | `beta` *(preview only)* | 2026-12-12 | 480p · 4–5s · 16:9 · Opt. audio · Start+End | Est. 410 cr | ~$3.28–$4.10 | $0.820–$1.024/s |
+| **MiniMax H3 Max Turbo** | Hailuo AI | `live` | 2027-01-01 | 480p/768p · 5–6s · 16:9 I2V / Multi T2V · Silent · Start+End | 60 cr | $0.48–$0.60 | **$0.096–$0.120/s** |
+| **Gemini Omni Flash 1.1** | Google | `live` | 2027-01-01 | 360p/720p/1080p · 3–8s · 16:9/9:16 · Opt. audio | 40 cr | $0.32–$0.40 | **$0.107–$0.133/s** |
+| **Veo 3.1 Lite** | Google | `live` | 2027-01-01 | 720p/1080p · 4–8s · 16:9/9:16 · Opt. audio · Start frame | 55 cr | $0.44–$0.55 | **$0.110–$0.137/s** |
+| **Luma Ray 3.2** | Luma AI | `live` | 2027-01-01 | 540p/720p · 5s · 16:9/9:16/1:1 · Silent · Start+End | 70 cr | $0.56–$0.70 | **$0.112–$0.140/s** |
+| **HappyWan** | Alibaba | `live` | 2027-01-01 | 480p/720p/1080p · 5–6s · 16:9/9:16/1:1 · Opt. audio · Start+End | 115 cr | $0.92–$1.15 | **$0.184–$0.230/s** |
+| **PixVerse V6 Max** | PixVerse | `live` | 2027-01-01 | 360p/540p/720p · 5–8s · 16:9/9:16/1:1 · Opt. audio · Start frame | 120 cr | $0.96–$1.20 | **$0.192–$0.240/s** |
+| **Wan 3.0 Prime** | Alibaba Wan | `live` | 2027-01-01 | 480p · 3–4s · 16:9/9:16/1:1 · Opt. audio · Start+End | 95 cr | $0.76–$0.95 | **$0.253–$0.316/s** |
+| **Seedance 2.0 Mini** | ByteDance | `live` | 2027-01-01 | 480p/720p · 5–6s · 16:9 · Opt. audio · Start+End | 180 cr | $1.44–$1.80 | **$0.288–$0.360/s** |
+| **Happy Horse 1.1** | Alibaba | `live` | 2027-01-01 | 720p/1080p · 5–6s · 16:9/9:16/1:1 · Built-in audio · Start frame | 315 cr | $2.52–$3.15 | **$0.504–$0.629/s** |
+| **Kling 4.0** | Kuaishou | `live` | 2027-01-01 | 720p/1080p · 5s · Matches Frame A (I2V) · Silent · Start+End | 350 cr | $2.80–$3.50 | **$0.560–$0.699/s** |
+| **Seedance 2.6 Flash** | ByteDance | `live` | 2027-01-01 | Fast Seedance 2.6 production tier | See JSON | See JSON | **$0.750–$0.937/s** |
+| **Seedance 2.5** | ByteDance | `live` | 2027-01-01 | 480p · 4–5s · 16:9 · Opt. audio · Start+End | 410 cr | $3.28–$4.10 | **$0.820–$1.024/s** |
+| **Kling 4.5 Preview** | Kuaishou | `live` | 2027-01-01 | Flagship Kling 4.5 production tier | See JSON | See JSON | **$0.880–$1.099/s** |
+| **Seedance 2.6** | ByteDance | `live` | 2027-01-01 | Flagship Seedance 2.6 production tier | See JSON | See JSON | **$1.850–$2.310/s** |
 | **Sora (Web, App & API)** | OpenAI | `retired` | 2026-09-24 | Web/App shut down 2026-04-26 · API retired 2026-09-24 | — | Discontinued by OpenAI | — |
 
 ### VideoBase One-Time Credit Pack Reference (Verified 2026-12-30)
@@ -65,9 +69,9 @@ All four files under [`data/`](data/) are unmodified snapshots fetched directly 
 
 | Local File | Canonical Live Source | Records | Contents |
 | :--- | :--- | :--- | :--- |
-| [`data/ai-video-pricing-benchmark.json`](data/ai-video-pricing-benchmark.json) | `https://videobase.app/data/ai-video-pricing-benchmark.json` | 3 packs · 6 market benchmarks · 128 tier rows | Full structured catalog with `meta`, `packs`, `policies`, `competitorBenchmarks`, and `videobaseTiers` |
-| [`data/ai-video-pricing-benchmark.csv`](data/ai-video-pricing-benchmark.csv) | `https://videobase.app/data/ai-video-pricing-benchmark.csv` | 134 data rows (128 `videobase_tier` + 6 `market_benchmark`) | Flat tabular snapshot for spreadsheets, pandas, DuckDB, or SQL |
-| [`data/ai-video-model-releases.json`](data/ai-video-model-releases.json) | `https://videobase.app/data/ai-video-model-releases.json` | 11 `modelMatrix` rows · 12 `entries` | Dated model launch, billing update, and retirement ledger (`asOf: 2026-12-30`) |
+| [`data/ai-video-pricing-benchmark.json`](data/ai-video-pricing-benchmark.json) | `https://videobase.app/data/ai-video-pricing-benchmark.json` | 3 packs · 6 market benchmarks · 270 tier rows | Full structured catalog with `meta`, `packs`, `policies`, `competitorBenchmarks`, and `videobaseTiers` |
+| [`data/ai-video-pricing-benchmark.csv`](data/ai-video-pricing-benchmark.csv) | `https://videobase.app/data/ai-video-pricing-benchmark.csv` | 276 data rows (270 `videobase_tier` + 6 `market_benchmark`) | Flat tabular snapshot for spreadsheets, pandas, DuckDB, or SQL |
+| [`data/ai-video-model-releases.json`](data/ai-video-model-releases.json) | `https://videobase.app/data/ai-video-model-releases.json` | 15 `modelMatrix` rows (14 live + 1 retired) · 12 `entries` | Dated model launch, billing update, and retirement ledger |
 | [`data/ai-video-model-releases.csv`](data/ai-video-model-releases.csv) | `https://videobase.app/data/ai-video-model-releases.csv` | 12 data rows | Flat chronological release and retirement log with official source URLs |
 
 ---
@@ -95,7 +99,7 @@ python3 scripts/query_benchmark.py --status live --audio true --max-usd-per-sec 
 ## Methodology & Trademark Notice
 
 - **Pricing projection**: VideoBase per-clip and per-second figures are calculated directly from the live production catalog (`1 credit = $0.00999` Starter / `$0.008925` Popular / `$0.00800` Pro; one-time non-expiring packs).
-- **Third-party market snapshots**: Competitor figures reflect publicly listed US pricing checked on `2026-12-29` without promotional first-month discounts. Different models and resolutions are explicitly labeled in `benchmarkModel`; no unverified or promotional claims are substituted.
+- **Third-party market snapshots**: Competitor figures reflect publicly listed US pricing checked on `2027-01-01` without promotional first-month discounts. Different models and resolutions are explicitly labeled in `benchmarkModel`; no unverified or promotional claims are substituted.
 - **Release ledger verification**: Cross-platform snapshots and vendor retirements (including OpenAI's Sora web/app shutdown on `2026-04-26` and Sora API retirement on `2026-09-24`) cite official public source URLs checked on `verifiedOn`. `previousPriceOrSpec` remains `null` unless dual-date official URLs verify a change.
 - **Disclosure & trademarks**: Maintained by the independent team behind [VideoBase](https://videobase.app/). OpenAI, Google, Hailuo AI, Alibaba, ByteDance, Kuaishou, Black Forest Labs, Runway, Higgsfield, Pollo AI, Kling AI, Luma, and fal.ai are trademarks of their respective owners. VideoBase is independent and not affiliated with them.
 
@@ -104,7 +108,7 @@ python3 scripts/query_benchmark.py --status live --audio true --max-usd-per-sec 
 ## Frequently Asked Questions
 
 ### What is the lowest-cost live 720p AI video option in this benchmark?
-As of `2026-12-29`, the lowest per-clip live 720p floor in the VideoBase catalog is **Veo 3.1 Lite** at 720p, 4 seconds, silent (**55 credits**, **$0.44 Pro / $0.55 Starter**, **$0.110–$0.137/s**), while its 6-second silent 720p tier reaches the lowest per-second 720p rate (**80 credits**, **$0.64 Pro / $0.80 Starter**, **$0.107–$0.133/s**). For 480p silent clips, **MiniMax H3 Max Turbo** runs at **60 credits** for 5 seconds (**$0.096–$0.120/s**) and **70 credits** for 6 seconds (**$0.093–$0.117/s**).
+As of `2027-01-01`, the lowest per-clip live 720p floor in the VideoBase catalog is **Veo 3.1 Lite** at 720p, 4 seconds, silent (**55 credits**, **$0.44 Pro / $0.55 Starter**, **$0.110–$0.137/s**), while its 6-second silent 720p tier reaches the lowest per-second 720p rate (**80 credits**, **$0.64 Pro / $0.80 Starter**, **$0.107–$0.133/s**). Lower-resolution draft clips start at **40 credits** on **Gemini Omni Flash 1.1** (360p) and **60 credits** on **MiniMax H3 Max Turbo** (480p 5s silent, **$0.096–$0.120/s**).
 
 ### How do one-time credit packs compare to monthly AI video subscriptions?
 One-time packs (such as VideoBase Starter $9.99 / Popular $24.99 / Pro $59.99) never expire unused credits and require no recurring billing, making them cost-effective for intermittent or multi-model work. Monthly subscriptions (Runway $15–$95/mo, Higgsfield AI $19–$129/mo, Pollo AI $15–$29+/mo, Kling AI $8.80–$32.56/mo) reset credits each cycle (except Runway Max's 1-month rollover) and fit teams consuming high monthly volume consistently.
@@ -116,7 +120,7 @@ No. According to OpenAI's official Help Center and API Deprecations documentatio
 Yes. As of `2027-01-01`, all **14 video engines** across **270 configurations** in [`data/ai-video-pricing-benchmark.json`](data/ai-video-pricing-benchmark.json) (including `Gemini Omni Flash 1.1`, `Veo 3.1 Lite`, `Luma Ray 3.2`, `Kling 4.5`, `Seedance 2.6` + Flash, `PixVerse V6 Max`, `Wan 3.0 Prime`, and `MiniMax H3 Max Turbo`) are `status=live` (`betaPreviewModelCount=0`). OpenAI Sora remains marked `retired`.
 
 ### How should I cite or refresh this dataset?
-Both JSON and CSV datasets are published under **CC BY 4.0**. For interactive calculations, live updates, or a visual walkthrough of the 6 live engines and calculator, see:
+Both JSON and CSV datasets are published under **CC BY 4.0**. For interactive calculations, live updates, or a visual walkthrough of the 14 live engines and calculator, see:
 - Interactive Cost Calculator: [https://videobase.app/ai-video-cost-calculator](https://videobase.app/ai-video-cost-calculator)
 - Live Model Release & Price Change Ledger: [https://videobase.app/ai-video-model-releases](https://videobase.app/ai-video-model-releases)
 - Video Walkthrough (2 min · Chapters + Live Calculator Demo): [AI Video Generator Cost Calculator (2026) on YouTube](https://youtu.be/ELYUf7dXfac)
@@ -128,7 +132,7 @@ Both JSON and CSV datasets are published under **CC BY 4.0**. For interactive ca
 This repository is licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)** — see [LICENSE](LICENSE).
 
 ```text
-VideoBase (2026). AI Video Pricing Benchmark & Model Release Dataset (verified 2026-12-29 / 2026-12-30).
+VideoBase (2027). AI Video Pricing Benchmark & Model Release Dataset (verified 2027-01-01).
 Canonical interactive calculator: https://videobase.app/ai-video-cost-calculator
 Canonical release ledger: https://videobase.app/ai-video-model-releases
 License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
